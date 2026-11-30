@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Moura Silva | Cartão Interativo</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2334d399'/><text x='50' y='67' font-size='48' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='%2304130c'>DS</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <div class="header-main">
+        <div class="avatar">DS</div>
+        <div>
+          <h1>David Moura Silva</h1>
+          <p class="subtitle">Computer Engineer | Software Development</p>
+          <p class="location">Évora, Portugal</p>
+        </div>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Selecionar idioma">
+        <button type="button" class="lang-btn active" data-lang="pt">PT</button>
+        <span class="lang-sep">|</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="sobre" role="tab" data-i18n="tab_about">Sobre</button>
+      <button class="tab-btn" data-tab="projetos" role="tab" data-i18n="tab_projects">Projetos</button>
+      <button class="tab-btn" data-tab="contactos" role="tab" data-i18n="tab_contacts">Contactos</button>
+    </nav>
+
+    <section class="tab-content">
+      <!-- ABA SOBRE -->
+      <div id="sobre" class="tab-panel active">
+        <div class="section-block first-section">
+          <h2 class="section-title" data-i18n="sec_desc">Descrição</h2>
+          <p class="bio" data-i18n="bio_text">
+            Licenciado em Engenharia Informática, com interesse nas áreas de Backend e Infraestruturas, mas disponível para abraçar diferentes desafios profissionais. Com grande capacidade de resolução de problemas, facilidade de comunicação e gosto pelo trabalho em equipa. Tenho bastante autonomia e adapto-me rapidamente a novas tecnologias e ambientes dinâmicos.
+          </p>
+        </div>
+
+        <div class="section-block">
+          <h2 class="section-title" data-i18n="sec_skills">Competências</h2>
+          <div class="tags">
+            <span>Python</span>
+            <span>Java</span>
+            <span data-i18n="skill_c">C (linguagem de programação)</span>
+            <span>SQL</span>
+            <span>JavaScript</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Node.js</span>
+            <span>OCaml</span>
+            <span>RISC-V</span>
+            <span>JSON</span>
+            <span data-i18n="skill_web">Desenvolvimento web</span>
+            <span>Docker</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Linux</span>
+            <span>Microsoft Windows</span>
+            <span>Terminal</span>
+            <span>Visual Studio Code</span>
+            <span>LaTeX</span>
+            <span>OverLeaf</span>
+            <span>Microsoft Office</span>
+            <span>Microsoft Word</span>
+            <span>Microsoft Excel</span>
+            <span>Microsoft PowerPoint</span>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <h2 class="section-title" data-i18n="sec_languages">Idiomas</h2>
+          <div class="info-grid">
+            <div class="info-box">
+              <strong data-i18n="lang_pt">Português</strong>
+              <span data-i18n="level_native">Fluente/Nativo</span>
+            </div>
+            <div class="info-box">
+              <strong data-i18n="lang_es">Espanhol</strong>
+              <span data-i18n="level_native">Fluente</span>
+            </div>
+            <div class="info-box">
+              <strong data-i18n="lang_en">Inglês</strong>
+              <span data-i18n="level_advanced">Nível avançado</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <h2 class="section-title" data-i18n="sec_education">Formação Académica</h2>
+          <div class="info-list">
+            <div class="info-box">
+              <strong data-i18n="edu_uni">Universidade de Évora</strong>
+              <span class="course" data-i18n="edu_uni_course">Engenharia Informática</span>
+              <span class="period">2023 – 2026</span>
+            </div>
+            <div class="info-box">
+              <strong data-i18n="edu_school">Escola Secundária Mouzinho da Silveira</strong>
+              <span class="course" data-i18n="edu_school_course">Ciências e Tecnologias</span>
+              <span class="period">2020 – 2023</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ABA PROJETOS -->
+      <div id="projetos" class="tab-panel">
+        <div class="project-list">
+          <article class="project-item">
+            <button type="button" class="project-header" aria-expanded="false">
+              <span class="project-title" data-i18n="proj1_title">Plataforma de Alojamento Estudantil</span>
+              <span class="project-toggle">
+                <span class="toggle-text" data-i18n="see_more">Ver mais</span>
+                <span class="arrow">▾</span>
+              </span>
+            </button>
+            <div class="project-details">
+              <p class="project-desc" data-i18n="proj1_desc">
+                Plataforma web full-stack desenvolvida para simplificar a procura, verificação e gestão de alojamento para estudantes, integrando autenticação segura e validação de identidade.
+              </p>
+              <ul class="project-meta">
+                <li>
+                  <strong data-i18n="meta_course">Disciplina em que foi desenvolvida:</strong>
+                  <span data-i18n="proj1_course">Estágio</span>
+                </li>
+                <li>
+                  <strong data-i18n="meta_tech">Tecnologias/Linguagens utilizadas:</strong>
+                  <span>REST API • PostgreSQL • OAuth 2.0 / SSO • KYC</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <button type="button" class="project-header" aria-expanded="false">
+              <span class="project-title" data-i18n="proj2_title">Sistema Distribuído de Monitorização Ambiental</span>
+              <span class="project-toggle">
+                <span class="toggle-text" data-i18n="see_more">Ver mais</span>
+                <span class="arrow">▾</span>
+              </span>
+            </button>
+            <div class="project-details">
+              <p class="project-desc" data-i18n="proj2_desc">
+                Arquitetura distribuída para recolha, processamento e consulta de métricas ambientais em tempo real provenientes de sensores remotos, com comunicação assíncrona e serviços contentorizados.
+              </p>
+              <ul class="project-meta">
+                <li>
+                  <strong data-i18n="meta_course">Disciplina em que foi desenvolvida:</strong>
+                  <span data-i18n="proj2_course">Sistemas Distribuídos</span>
+                </li>
+                <li>
+                  <strong data-i18n="meta_tech">Tecnologias/Linguagens utilizadas:</strong>
+                  <span>Java (Spring Boot) • gRPC • MQTT • Docker</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <button type="button" class="project-header" aria-expanded="false">
+              <span class="project-title">GymProgress</span>
+              <span class="project-toggle">
+                <span class="toggle-text" data-i18n="see_more">Ver mais</span>
+                <span class="arrow">▾</span>
+              </span>
+            </button>
+            <div class="project-details">
+              <p class="project-desc" data-i18n="proj3_desc">
+                Aplicação móvel nativa para Android focada no registo e acompanhamento de treinos, planos de exercícios e evolução de carga, construída seguindo a arquitetura MVVM.
+              </p>
+              <ul class="project-meta">
+                <li>
+                  <strong data-i18n="meta_course">Disciplina em que foi desenvolvida:</strong>
+                  <span data-i18n="proj3_course">Sistemas Móveis e Aplicações</span>
+                </li>
+                <li>
+                  <strong data-i18n="meta_tech">Tecnologias/Linguagens utilizadas:</strong>
+                  <span>Kotlin • Jetpack Compose • MVVM</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <button type="button" class="project-header" aria-expanded="false">
+              <span class="project-title" data-i18n="proj4_title">Simulador de Sistema Operativo</span>
+              <span class="project-toggle">
+                <span class="toggle-text" data-i18n="see_more">Ver mais</span>
+                <span class="arrow">▾</span>
+              </span>
+            </button>
+            <div class="project-details">
+              <p class="project-desc" data-i18n="proj4_desc">
+                Simulador modular do núcleo de um sistema operativo em ambiente Linux, implementando o ciclo de vida de processos e threads, escalonamento Round-Robin e gestão de memória paginada.
+              </p>
+              <ul class="project-meta">
+                <li>
+                  <strong data-i18n="meta_course">Disciplina em que foi desenvolvida:</strong>
+                  <span data-i18n="proj4_course">Sistemas Operativos</span>
+                </li>
+                <li>
+                  <strong data-i18n="meta_tech">Tecnologias/Linguagens utilizadas:</strong>
+                  <span data-i18n="proj4_tech">C • Linux • Escalonamento &amp; Paginação</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- ABA CONTACTOS -->
+      <div id="contactos" class="tab-panel">
+        <p class="bio" data-i18n="contact_intro">
+          Motivado para novos desafios, novas aprendizagens e oportunidades no mundo da tecnologia.
+        </p>
+
+        <div class="section-block">
+          <h2 class="section-title" data-i18n="sec_channels">Canais Diretos</h2>
+          <div class="contact-list">
+            <a href="https://www.linkedin.com/in/david-moura-da-silva/" target="_blank" rel="noopener" class="contact-item">
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <strong class="contact-value">linkedin.com/in/david-moura-da-silva</strong>
+              </div>
+              <span class="contact-action" data-i18n="action_open">Abrir ↗</span>
+            </a>
+
+            <div class="contact-item">
+              <div>
+                <span class="contact-label">Email</span>
+                <strong class="contact-value">davidmacassilva@gmail.com</strong>
+              </div>
+              <button type="button" class="copy-btn" data-copy="davidmacassilva@gmail.com" data-i18n="action_copy">
+                Copiar
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="contact-label" data-i18n="label_phone">Telemóvel</span>
+                <strong class="contact-value">+351 927 823 202</strong>
+              </div>
+              <div class="contact-btn-group">
+                <a href="tel:+351927823202" class="copy-btn link-btn" data-i18n="action_call">Ligar</a>
+                <button type="button" class="copy-btn" data-copy="927823202" data-i18n="action_copy">
+                  Copiar
+                </button>
+              </div>
+            </div>
+
+            <a href="https://github.com/davidsilva25" target="_blank" rel="noopener" class="contact-item">
+              <div>
+                <span class="contact-label">GitHub</span>
+                <strong class="contact-value">github.com/davidsilva25</strong>
+              </div>
+              <span class="contact-action" data-i18n="action_open">Abrir ↗</span>
+            </a>
+          </div>
+          <span id="copy-feedback" class="feedback"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
